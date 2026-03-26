@@ -1,0 +1,110 @@
+{
+  "model": "JambuGPT (llama3 via Ollama)",
+  "tests_run": 5,
+  "average_score": 83,
+  "results": [
+    {
+      "test_id": "debug_001",
+      "category": "debugging",
+      "difficulty": "easy",
+      "question": "Fix this Python bug: def divide(a, b): return a / b  \u2014 crashes when b is 0",
+      "response_preview": "```python\ndef divide(a, b):\n    if b == 0:\n        raise ValueError(\"Cannot divide by zero!\")\n    return a / b\n```\n\nExplanation:\n\nThe original code simply returns the result of `a` divided by `b`, whi...",
+      "elapsed": 12.81,
+      "scores": {
+        "keyword_coverage": 67,
+        "code_present": 100,
+        "length_quality": 100,
+        "structure": 40,
+        "pro_tip": 100,
+        "overall": 79,
+        "keywords_found": [
+          "ZeroDivisionError",
+          "except"
+        ],
+        "word_count": 102
+      }
+    },
+    {
+      "test_id": "explain_001",
+      "category": "explanation",
+      "difficulty": "medium",
+      "question": "Explain the difference between == and 'is' in Python with examples",
+      "response_preview": "A fundamental question!\n\nIn Python, `==` is used for equality comparison, while `is` is used to check if two objects are the same instance. Let's dive into some examples:\n\n**Equality Comparison (==)**...",
+      "elapsed": 15.5,
+      "scores": {
+        "keyword_coverage": 100,
+        "code_present": 100,
+        "length_quality": 100,
+        "structure": 80,
+        "pro_tip": 100,
+        "overall": 97,
+        "keywords_found": [
+          "identity",
+          "equality"
+        ],
+        "word_count": 383
+      }
+    },
+    {
+      "test_id": "arch_001",
+      "category": "architecture",
+      "difficulty": "hard",
+      "question": "Design a rate limiter for an API that allows 100 requests per minute per user",
+      "response_preview": "A rate limiter! Let's get to it!\n\nHere's a design for a rate limiter that allows 100 requests per minute per user:\n```python\nimport time\nfrom collections import defaultdict\n\nclass RateLimiter:\n    def...",
+      "elapsed": 19.02,
+      "scores": {
+        "keyword_coverage": 33,
+        "code_present": 100,
+        "length_quality": 100,
+        "structure": 80,
+        "pro_tip": 100,
+        "overall": 74,
+        "keywords_found": [
+          "Redis"
+        ],
+        "word_count": 313
+      }
+    },
+    {
+      "test_id": "optimize_001",
+      "category": "optimization",
+      "difficulty": "medium",
+      "question": "This function is slow: [x*2 for x in range(1000000) if x % 2 == 0]. How to optimize?",
+      "response_preview": "A classic example of a slow list comprehension!\n\nThe issue here is that the `range` function creates an iterator, and then we're iterating over it again with the list comprehension. This leads to unne...",
+      "elapsed": 10.65,
+      "scores": {
+        "keyword_coverage": 100,
+        "code_present": 100,
+        "length_quality": 100,
+        "structure": 40,
+        "pro_tip": 100,
+        "overall": 91,
+        "keywords_found": [
+          "generator",
+          "memory"
+        ],
+        "word_count": 140
+      }
+    },
+    {
+      "test_id": "security_001",
+      "category": "security",
+      "difficulty": "hard",
+      "question": "What are the top 3 security vulnerabilities in this Flask app: app.run(debug=True, host='0.0.0.0')",
+      "response_preview": "A Flask app with debug mode enabled and a publicly accessible host! That's like leaving your front door wide open for potential attackers. Let me highlight the top 3 security vulnerabilities I've foun...",
+      "elapsed": 20.45,
+      "scores": {
+        "keyword_coverage": 33,
+        "code_present": 100,
+        "length_quality": 100,
+        "structure": 80,
+        "pro_tip": 100,
+        "overall": 74,
+        "keywords_found": [
+          "debug"
+        ],
+        "word_count": 292
+      }
+    }
+  ]
+}
